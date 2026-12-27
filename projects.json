@@ -1,0 +1,301 @@
+{
+  "site": {
+    "brandName": "LOKMANE.ENG",
+    "ownerName": "Lokmane T.A",
+    "tagline": "Mechanical Designer (Heavy Industry) @ Tosyali Algerie — Industrial Equipment, Weldments & Manufacturing Drawings",
+    "about": "Mechanical Designer working in heavy industry and steel manufacturing, with hands-on experience in industrial equipment design, assembly documentation, and manufacturing-oriented drawings. Master’s degree in Mechanical Engineering (2023), focused on translating assembly-level designs into clear, manufacturable part and fabrication drawings accounting for materials, tolerances, weldments, machining limits, and on-site installation conditions.",
+    "email": "lokmane.ta@outlook.com",
+    "linkedin": "https://www.linkedin.com",
+    "grabcad": "https://grabcad.com/lokmane.t.a-1",
+    "github": "https://github.com/lokmantabet"
+  },
+  "projects": [
+    {
+      "id": "pump-bell-housing-adapter",
+      "title": "Pump-to-Motor Bell Housing Adapter (Cast-to-Weldment Redesign)",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": ["Prototypes / 3D Prints"],
+      "year": "2026",
+      "summary": "Reverse-engineered industrial pump-to-motor mounting lantern redesigned from brittle gray cast iron into a stress-relieved carbon steel weldment.",
+      "description": "Reverse-engineered and redesigned pump-to-motor mounting lantern (bell housing adapter) originally installed on a vertical/horizontal industrial pump skid.\n\nConverts the original single-piece gray cast iron / cast steel OEM housing—which suffered brittle fracture around the upper motor-mounting flange from vibration, misalignment stress, and thermal/mechanical shock—into a carbon steel plate weldment fabricated with standard machining operations and post-weld stress relief heat treatment prior to final CNC/lathe facing for concentricity.",
+      "thumbnail": "assets/projects/grabcad/pump-bell-housing-adapter/img_1.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/pump-bell-housing-adapter/img_1.png", "caption": "3D CAD assembly of the redesigned weldment bell housing adapter" },
+        { "url": "assets/projects/grabcad/pump-bell-housing-adapter/img_5.png", "caption": "CAD model inspection and flange geometry" },
+        { "url": "assets/projects/grabcad/pump-bell-housing-adapter/img_2.jpg", "caption": "On-site fractured OEM cast housing reference (1)" },
+        { "url": "assets/projects/grabcad/pump-bell-housing-adapter/img_3.jpg", "caption": "On-site fractured OEM cast housing reference (2)" },
+        { "url": "assets/projects/grabcad/pump-bell-housing-adapter/img_4.jpg", "caption": "Field installation & dimensional verification" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["Autodesk Inventor", "STEP / IGES", "Rendering"],
+        "materials": ["Carbon Steel Plate Weldment", "Post-Weld Stress Relief + CNC Facing"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Design Type", "value": "Cast-to-Weldment Redesign" },
+          { "label": "Included Files", "value": ".IPT, .STP, Site Photos" },
+          { "label": "GrabCAD Downloads", "value": "30" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/pump-to-motor-bell-housing-adapter-cast-to-weldment-redesign-1",
+          "format": "IPT / STEP",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "ktx-rotex-75",
+      "title": "KTX — ROTEX 75 Coupling Assembly",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": ["Technical Drawings"],
+      "year": "2026",
+      "summary": "Detailed multi-part 3D CAD assembly of a ROTEX 75 torsionally flexible jaw coupling with 92 Shore-A T-PUR spider.",
+      "description": "Detailed 3D model of a ROTEX 75 assembly created for mechanical design, clearance verification, and visualization.\n\nIncludes the main assembly (.iam), individual hub and spider components (.ipt and .stp), and technical reference documentation (.pdf) for further CAD or manufacturing development.",
+      "thumbnail": "assets/projects/grabcad/ktx-rotex-75/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/ktx-rotex-75/img_0.png", "caption": "ROTEX 75 complete coupling assembly" },
+        { "url": "assets/projects/grabcad/ktx-rotex-75/img_1.png", "caption": "Exploded / component view" },
+        { "url": "assets/projects/grabcad/ktx-rotex-75/img_2.png", "caption": "92 T-PUR elastomer spider detail" },
+        { "url": "assets/projects/grabcad/ktx-rotex-75/img_3.png", "caption": "Hub geometry and bore detail" },
+        { "url": "assets/projects/grabcad/ktx-rotex-75/img_4.png", "caption": "Assembly orthographic reference" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["Autodesk Inventor", "STEP / IGES", "Rendering"],
+        "materials": ["Machined Steel Hubs", "92 Shore-A T-PUR Spider"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Coupling Series", "value": "ROTEX 75" },
+          { "label": "Included Files", "value": ".IAM, .IPT, .STP, .PDF (12 files)" },
+          { "label": "GrabCAD Downloads", "value": "37" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/ktx-rotex-75-1",
+          "format": "IAM / STEP / PDF",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "lifting-basket",
+      "title": "Industrial Lifting Basket (1×1×1 m / 900 kg)",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": [],
+      "year": "2026",
+      "summary": "Heavy-duty 1×1×1 m welded steel lifting basket engineered for 900 kg working load limit with 260 kg tare weight.",
+      "description": "Heavy-industry material handling lifting basket designed for overhead crane operations in steel manufacturing environments.\n\nIncludes full Inventor General Assembly (.iam) and neutral STEP (.stp) release geometry.",
+      "thumbnail": "assets/projects/grabcad/lifting-basket/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/lifting-basket/img_0.png", "caption": "Isometric CAD view of 1×1×1 m lifting basket" },
+        { "url": "assets/projects/grabcad/lifting-basket/img_1.png", "caption": "Structural frame & lifting lug detail" },
+        { "url": "assets/projects/grabcad/lifting-basket/img_2.png", "caption": "Side elevation view" },
+        { "url": "assets/projects/grabcad/lifting-basket/img_3.png", "caption": "Base and corner reinforcement" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["Autodesk Inventor", "STEP / IGES", "Rendering"],
+        "materials": ["Structural Carbon Steel Weldment"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Envelope", "value": "1.0 × 1.0 × 1.0 m" },
+          { "label": "Self Weight", "value": "260 kg" },
+          { "label": "Working Load Limit", "value": "900 kg" },
+          { "label": "GrabCAD Downloads", "value": "35" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/lifting-basket-1",
+          "format": "IAM / STEP",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "warehouse-mono-crane-frame",
+      "title": "Optimized 2-Ton Warehouse Mono Crane Frame — Design & Study",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": ["Videos & Simulations"],
+      "year": "2026",
+      "summary": "Structurally optimized monorail crane support frame and rail system rated for 2-ton warehouse lifting operations.",
+      "description": "Structure frame and rail system for a warehouse mono crane, designed and structurally optimized for heavy lifting industrial safety.\n\nIncludes structural CAD assembly (.stp) alongside on-site fabrication and installation photos.",
+      "thumbnail": "assets/projects/grabcad/warehouse-mono-crane-frame/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/warehouse-mono-crane-frame/img_0.png", "caption": "Mono crane structural frame CAD assembly" },
+        { "url": "assets/projects/grabcad/warehouse-mono-crane-frame/img_1.png", "caption": "Beam and gusset connection study" },
+        { "url": "assets/projects/grabcad/warehouse-mono-crane-frame/img_2.png", "caption": "Rail and baseplate layout" },
+        { "url": "assets/projects/grabcad/warehouse-mono-crane-frame/img_5.png", "caption": "Structural optimization view" },
+        { "url": "assets/projects/grabcad/warehouse-mono-crane-frame/img_3.jpg", "caption": "Fabricated structure on-site (1)" },
+        { "url": "assets/projects/grabcad/warehouse-mono-crane-frame/img_4.jpg", "caption": "Fabricated structure on-site (2)" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["STEP / IGES", "Rendering", "Structural Study"],
+        "materials": ["Structural Steel I-Beam & Gussets"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Rated Capacity", "value": "2 Tons (2,000 kg)" },
+          { "label": "Included Files", "value": "mono-crane structure.stp + Photos" },
+          { "label": "GrabCAD Downloads", "value": "22" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/optimized-2-ton-warehouse-mono-crane-frame-design-study-1",
+          "format": "STEP",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "flange-couplings-swc-120bh",
+      "title": "Flange Couplings for Motor to Rolling Table (Universal Spindle SWC 120BH)",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": ["Prototypes / 3D Prints"],
+      "year": "2026",
+      "summary": "Heavy-duty AISI 4340 motor-side and roller-side flange couplings engineered for rolling table conveyor drive with SWC 120BH universal spindle.",
+      "description": "Flange couplings designed to connect a motor shaft to a rolling table (conveyor) shaft, integrated with a Universal Spindle SWC 120BH to accommodate angular/axial misalignment and reduce mechanical stress.\n\nSpecified in high-strength alloy steel (AISI 4340) for heavy-duty steel-mill rolling table systems, with DFM-oriented tolerances and machined prototypes.",
+      "thumbnail": "assets/projects/grabcad/flange-couplings-swc-120bh/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/flange-couplings-swc-120bh/img_0.png", "caption": "Flange coupling CAD assembly" },
+        { "url": "assets/projects/grabcad/flange-couplings-swc-120bh/img_1.png", "caption": "Motor-side and roller-side coupling pair" },
+        { "url": "assets/projects/grabcad/flange-couplings-swc-120bh/img_5.png", "caption": "Spindle interface geometry" },
+        { "url": "assets/projects/grabcad/flange-couplings-swc-120bh/img_2.jpg", "caption": "Machined coupling hardware (1)" },
+        { "url": "assets/projects/grabcad/flange-couplings-swc-120bh/img_3.jpg", "caption": "Machined coupling hardware (2)" },
+        { "url": "assets/projects/grabcad/flange-couplings-swc-120bh/img_4.jpg", "caption": "On-site rolling table installation" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["STEP / IGES", "Rendering"],
+        "materials": ["AISI 4340 High-Strength Alloy Steel", "CNC Turning & Milling"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Spindle Interface", "value": "Universal Spindle SWC 120BH" },
+          { "label": "Included Files", "value": "Motor & Roller Side .STP + Photos" },
+          { "label": "GrabCAD Downloads", "value": "56" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/flange-couplings-for-motor-to-rolling-table-connection-with-universal-spindle-swc-120bh-1",
+          "format": "STEP",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "revised-din-908-blind-plug",
+      "title": "Revised DIN 908 G2A-ST Blind Plug",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": ["Technical Drawings"],
+      "year": "2026",
+      "summary": "Maintenance-friendly revision of DIN 908 G2A-ST blind plug replacing the internal Allen socket with an external hex head.",
+      "description": "Design revision modifying the original DIN 908 G2A-ST blind plug by replacing the hexagon socket (Allen key) with an external hexagonal bolt head.\n\nEnables easier removal with standard wrenches/spanners during plant maintenance while preserving DIN 908 G2A-ST thread and sealing requirements.",
+      "thumbnail": "assets/projects/grabcad/revised-din-908-blind-plug/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/revised-din-908-blind-plug/img_0.png", "caption": "Revised DIN 908 G2A-ST blind plug CAD render" },
+        { "url": "assets/projects/grabcad/revised-din-908-blind-plug/img_1.png", "caption": "External hex head & thread profile" },
+        { "url": "assets/projects/grabcad/revised-din-908-blind-plug/img_2.jpeg", "caption": "Original damaged plug reference" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["STEP / IGES", "Rendering"],
+        "materials": ["Machined Carbon / Alloy Steel"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Standard Base", "value": "DIN 908 G2A-ST (Rev A)" },
+          { "label": "Drive Type", "value": "External Hex Head" },
+          { "label": "GrabCAD Downloads", "value": "31" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/revised-din-908-g2a-st-blind-plug-1",
+          "format": "STEP",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "chain-sprocket-adjustable-plate",
+      "title": "Chain Sprocket with Adjustable Plate — Revised Design",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": ["Technical Drawings"],
+      "year": "2026",
+      "summary": "Upgraded chain sprocket tensioner assembly with larger shear pin, SKF 6008-2RS1 bearing upgrade, and adjustable alignment plate.",
+      "description": "Chain sprocket assembly featuring an adjustable plate revised after shear damage to the original pin under excessive industrial load.\n\nKey improvements: increased pin diameter for higher shear strength, bearing upgraded from SKF 6005 to SKF 6008-2RS1, and an adjustable plate for chain alignment and tensioning. Includes full STEP assembly files and SKF technical datasheets.",
+      "thumbnail": "assets/projects/grabcad/chain-sprocket-adjustable-plate/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/chain-sprocket-adjustable-plate/img_0.png", "caption": "Revised chain sprocket & adjustable plate assembly" },
+        { "url": "assets/projects/grabcad/chain-sprocket-adjustable-plate/img_1.png", "caption": "SKF 6008 bearing & pin upgrade" },
+        { "url": "assets/projects/grabcad/chain-sprocket-adjustable-plate/img_2.png", "caption": "Adjustable tensioning plate detail" },
+        { "url": "assets/projects/grabcad/chain-sprocket-adjustable-plate/img_3.png", "caption": "Sub-assembly components" },
+        { "url": "assets/projects/grabcad/chain-sprocket-adjustable-plate/img_4.png", "caption": "Welding assembly configuration" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["STEP / IGES", "Rendering"],
+        "materials": ["Machined Steel Sprocket & Pin", "SKF 6008-2RS1 Bearing"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Bearing Upgrade", "value": "SKF 6005 → SKF 6008-2RS1" },
+          { "label": "Included Files", "value": "6× .STP + 2× .PDF Datasheets" },
+          { "label": "GrabCAD Downloads", "value": "36" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/chain-sprocket-with-adjustable-plate-revised-design-1",
+          "format": "STEP / PDF",
+          "size": "GrabCAD"
+        }
+      ]
+    },
+    {
+      "id": "grease-fitting-pinch-roll",
+      "title": "Pinch Roll Grease Fitting Block (Dual G1/4 Ports)",
+      "category": "CAD & 3D Models",
+      "secondaryCategories": [],
+      "year": "2026",
+      "summary": "Compact machined grease distribution block with intersecting straight and 90° G1/4 threaded ports for pinch roll lubrication.",
+      "description": "Compact grease fitting block designed for pinch roll lubrication systems, featuring a cubic geometry with two intersecting G1/4 threaded ports (one straight passage and one 90-degree passage) for grease flow and flexible hose routing in confined industrial assemblies.",
+      "thumbnail": "assets/projects/grabcad/grease-fitting-pinch-roll/img_0.png",
+      "gallery": [
+        { "url": "assets/projects/grabcad/grease-fitting-pinch-roll/img_0.png", "caption": "Grease fitting block 3D CAD model" },
+        { "url": "assets/projects/grabcad/grease-fitting-pinch-roll/img_3.png", "caption": "Intersecting G1/4 internal passage view" },
+        { "url": "assets/projects/grabcad/grease-fitting-pinch-roll/img_1.jpeg", "caption": "Field pinch roll reference (1)" },
+        { "url": "assets/projects/grabcad/grease-fitting-pinch-roll/img_2.jpeg", "caption": "Field pinch roll reference (2)" }
+      ],
+      "video": null,
+      "specs": {
+        "software": ["STEP / IGES", "Rendering"],
+        "materials": ["Machined Steel Block"],
+        "year": "2026",
+        "keySpecs": [
+          { "label": "Port Threads", "value": "2× Intersecting G1/4" },
+          { "label": "Application", "value": "Pinch Roll Lubrication" },
+          { "label": "GrabCAD Downloads", "value": "22" }
+        ]
+      },
+      "downloads": [
+        {
+          "label": "View & Download on GrabCAD",
+          "url": "https://grabcad.com/library/grease-fitting-5",
+          "format": "STEP",
+          "size": "GrabCAD"
+        }
+      ]
+    }
+  ]
+}
